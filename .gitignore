@@ -1,0 +1,10 @@
+*.exe
+*.txt
+*.spec
+.venv/
+__pycache__/
+build/
+capturas/
+dist/
+documentos/
+perfil_chrome/
